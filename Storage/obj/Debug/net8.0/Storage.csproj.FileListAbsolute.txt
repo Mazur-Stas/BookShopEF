@@ -1,0 +1,14 @@
+D:\ASP.NET\Lesson4\Storage\bin\Debug\net8.0\Storage.deps.json
+D:\ASP.NET\Lesson4\Storage\bin\Debug\net8.0\Storage.dll
+D:\ASP.NET\Lesson4\Storage\bin\Debug\net8.0\Storage.pdb
+D:\ASP.NET\Lesson4\Storage\obj\Debug\net8.0\Storage.csproj.AssemblyReference.cache
+D:\ASP.NET\Lesson4\Storage\obj\Debug\net8.0\Storage.GeneratedMSBuildEditorConfig.editorconfig
+D:\ASP.NET\Lesson4\Storage\obj\Debug\net8.0\Storage.AssemblyInfoInputs.cache
+D:\ASP.NET\Lesson4\Storage\obj\Debug\net8.0\Storage.AssemblyInfo.cs
+D:\ASP.NET\Lesson4\Storage\obj\Debug\net8.0\Storage.csproj.CoreCompileInputs.cache
+D:\ASP.NET\Lesson4\Storage\obj\Debug\net8.0\Storage.dll
+D:\ASP.NET\Lesson4\Storage\obj\Debug\net8.0\refint\Storage.dll
+D:\ASP.NET\Lesson4\Storage\obj\Debug\net8.0\Storage.pdb
+D:\ASP.NET\Lesson4\Storage\obj\Debug\net8.0\ref\Storage.dll
+D:\ASP.NET\Lesson4\Storage\bin\Debug\net8.0\Storage.runtimeconfig.json
+D:\ASP.NET\Lesson4\Storage\obj\Debug\net8.0\Storage.genruntimeconfig.cache
